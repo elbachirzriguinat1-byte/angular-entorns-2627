@@ -8,10 +8,11 @@ import { Capcalera } from './componentes/capcalera/capcalera';
 import { Tarjetas } from './componentes/tarjetas/tarjetas';
 import { Botiga } from './bindings/botiga/botiga';
 import { ComponenetePadre } from './componenete-padre/componenete-padre';
+import { Inici } from './pages/inici/inici';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,FormsModule,Capcalera,Botiga,ComponenetePadre],
+  imports: [RouterOutlet,FormsModule,Capcalera,Botiga,ComponenetePadre,Inici],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
