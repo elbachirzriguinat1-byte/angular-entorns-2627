@@ -50,7 +50,7 @@
                         <article class="producto-card"
                             [class.producto-destacado]="producteDestacat(producte)"
                             [class.producto-agotado]="productesgotat(producte)">
-                        
+                            
                             <div class="producto-imagen">
 
                                 @if (producte.imatgeUrl) {
@@ -209,7 +209,7 @@
                     </div>
 
                 </div>
-
+       
                 <div class="carrito-pie">
 
                     <button
@@ -217,9 +217,7 @@
                         class="btn btn-warning btn-block"
                         (click)="Total_precio()">
 
-                        {{ mostrar_total
-                            ? 'Ocultar el Total'
-                            : 'Mostrar total a pagar' }}
+                        {{ mostrar_total ? 'Ocultar el Total'  : 'Mostrar total a pagar' }}
 
                     </button>
 
